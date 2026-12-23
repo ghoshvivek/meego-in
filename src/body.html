@@ -1,0 +1,295 @@
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="navwrap">
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Meego home"><span class="wm">meego<span class="dot" aria-hidden="true"></span></span></a>
+    <a class="link active" href="#top">Home</a>
+    <a class="link" href="#how">How it works</a>
+    <a class="link" href="#compare">Benchmarking</a>
+    <a class="link" href="#pulse">Freight pulse</a>
+    <a class="link" href="#businesses">For businesses</a>
+    <a class="cta" href="#quote">Get a quote</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+  </nav>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+    <a href="#top">Home</a>
+    <a href="#how">How it works</a>
+    <a href="#compare">Benchmarking</a>
+    <a href="#pulse">Freight pulse</a>
+    <a href="#businesses">For businesses</a>
+    <a href="#quote">Get a quote</a>
+  </nav>
+</div>
+
+<main id="main">
+<header class="hero">
+  <canvas id="map" aria-hidden="true"></canvas>
+  <div class="hero-shade"></div>
+
+  <aside class="pulse-card" aria-label="Delhi NCR Freight Pulse">
+    <div class="top"><span class="lbl"><span class="sq"></span>Delhi NCR Freight Pulse</span><span class="src-tag">Cited data</span></div>
+    <div class="pm">
+      <div class="v">~16,900</div>
+      <div class="d">Heavy-duty trucks entering Delhi daily</div>
+      <div class="s">IIT Delhi · TERI · A-PAG, Jun 2026</div>
+    </div>
+    <div class="pm">
+      <div class="v">~3,757<small>MT/day</small></div>
+      <div class="d">DEL air cargo, Oct 2026 · +22.6% YoY</div>
+      <div class="s"><a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex4.pdf" target="_blank" rel="noopener">AAI</a> Traffic News, Oct 2026, Annexure IV-C</div>
+    </div>
+    <div class="asof"><a href="#pulse">See all benchmarks ↓</a></div>
+  </aside>
+
+  <div class="legend" aria-hidden="true">
+    <span class="chip"><i style="background:#3DD6E0"></i>Moving freight <small>· illustrative trails</small></span>
+    <span class="chip"><i class="sq" style="background:#E26A2C"></i>Top freight gateways</span>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">Road freight · Delhi NCR</div>
+      <h1>Benchmark freight<br class="dbr"> providers. Ship<br class="dbr"> with confidence.</h1>
+      <p class="lead">Road freight across Delhi NCR. Meego puts logistics providers in one place, fills in the data they don't publish, and helps your business pick the right one.</p>
+      <div class="actions">
+        <a class="btn primary" href="#quote">Get a quote</a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <p class="caption">Map trails are illustrative. Live Meego shipment telemetry connects as platform volume scales.</p>
+    </div>
+  </div>
+  <button class="motion-toggle" id="motion" type="button" aria-pressed="false">Pause motion</button>
+</header>
+
+<section class="block" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">How it works</div><h2>From request to delivery, in one place.</h2></div>
+      <p>Tell us what you're shipping, benchmark providers side by side, choose the one that fits, and track it from the same screen.</p>
+    </div>
+    <ol class="steps" style="list-style:none;margin:0;padding:0">
+      <li class="step"><div class="n">01</div><h3>Tell us what you're shipping</h3><p>Pickup, drop, weight and type of goods.</p></li>
+      <li class="step"><div class="n">02</div><h3>Benchmark providers side by side</h3><p>See price, transit time and reliability, with estimates clearly marked.</p></li>
+      <li class="step"><div class="n">03</div><h3>Choose the one that fits</h3><p>Your pick, your terms.</p></li>
+      <li class="step"><div class="n">04</div><h3>Track it</h3><p>Follow the shipment from the same screen.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="compare">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Provider benchmarking</div><h2>Where the data is thin, we fill the gap.</h2></div>
+      <p>Freight data in India is scattered and incomplete. Even at Delhi's RFID border plazas, roughly 20% of daily truck entries go unrecorded digitally (IIT Delhi / TERI / A-PAG, 2026). Meego's algorithms estimate missing pricing, transit times and reliability where providers don't publish them, and always show which numbers are <b style="color:var(--ink);font-weight:600">Measured</b> and which are <b style="color:var(--ink);font-weight:600">Estimate</b>.</p>
+    </div>
+    <div class="compare-grid">
+      <div class="panel">
+        <div class="ph"><span class="t">Provider benchmarking</span><span style="display:flex;gap:10px;align-items:center"><span class="s">Road freight · Delhi NCR</span><span class="illus">Interface illustration</span></span></div>
+        <table class="cmp">
+          <thead><tr><th>Provider</th><th>Price</th><th>Transit</th><th class="hide-m">Reliability</th><th class="hide-m">Status</th></tr></thead>
+          <tbody>
+            <tr class="pick"><td class="p">Provider A</td><td>— <span class="meas">Measured</span></td><td>1 day <span class="meas">Measured</span></td><td class="hide-m">— <span class="est">Estimate</span></td><td class="hide-m"><span class="status tr"><i></i>In transit</span></td></tr>
+            <tr><td class="p">Provider B</td><td>— <span class="est">Estimate</span></td><td>2 days <span class="meas">Measured</span></td><td class="hide-m">— <span class="meas">Measured</span></td><td class="hide-m"><span class="status dl"><i></i>Delivered</span></td></tr>
+            <tr><td class="p">Provider C</td><td>— <span class="meas">Measured</span></td><td>1 day <span class="est">Estimate</span></td><td class="hide-m">— <span class="est">Estimate</span></td><td class="hide-m"><span class="status dy"><i></i>Delayed</span></td></tr>
+          </tbody>
+        </table>
+        <div class="pf">Interface illustration only. Provider names, prices and scores are intentionally not shown.</div>
+      </div>
+      <div class="side">
+        <div class="card">
+          <div class="k">Reading the numbers</div>
+          <div class="key">
+            <div><span class="meas" style="margin-left:0">Measured</span> Reported by the provider or recorded by Meego.</div>
+            <div><span class="est" style="margin-left:0">Estimate</span> Filled in by Meego's algorithms.</div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="k">Colour key</div>
+          <div class="key">
+            <div><span class="status dl"><i></i></span> Green: delivered or positive</div>
+            <div><span class="status tr"><i></i></span> Cyan: in transit or live</div>
+            <div><span class="status dy"><i></i></span> Red: delays</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="pulse">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Delhi NCR Freight Pulse</div><h2>The freight moving through Delhi NCR.</h2></div>
+      <p>Real-time public feeds aren't available, so we start with verified benchmarks from published studies and official airport statistics. Every figure below is cited.</p>
+    </div>
+    <div class="tracker">
+      <div class="th">
+        <div>
+          <div class="lbl"><span class="sq"></span><span id="pulseLabel">Road freight · Delhi NCR</span></div>
+          <div class="big" id="pulseBig">~16,900</div>
+          <div class="sub" id="pulseSub">Heavy-duty interstate trucks entering Delhi every day, based on RFID records across 121 toll plazas.</div>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Freight pulse view">
+          <button role="tab" id="tab-road" aria-controls="panel-road" aria-selected="true" type="button" data-tab="road">Road Freight (Delhi NCR)</button>
+          <button role="tab" id="tab-air" aria-controls="panel-air" aria-selected="false" tabindex="-1" type="button" data-tab="air">Air Cargo Gateway (DEL)</button>
+        </div>
+      </div>
+
+      <div class="pulse-grid" role="tabpanel" id="panel-road" aria-labelledby="tab-road">
+        <div class="chartbox">
+          <div class="ct">Daily entries into Delhi · vehicles per day</div>
+          <canvas id="roadChart" role="img" aria-label="Bar chart: about 16,900 heavy-duty interstate trucks and about 70,000 total commercial vehicles enter Delhi per day."></canvas>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="v hl">~16,900 <span style="font-size:.5em;color:var(--muted)">/ day</span></div><div class="d">Heavy-duty interstate trucks entering Delhi</div><div class="s">IIT Delhi, TERI &amp; A-PAG, June 2026 · 121 toll plazas and 4,700+ driver surveys</div></div>
+          <div class="metric"><div class="v">~70,000 <span style="font-size:.5em;color:var(--muted)">/ day</span></div><div class="d">Total commercial vehicles entering Delhi from NCR</div><div class="s">MCD border toll estimates · includes commercial cars/taxis, buses, LCVs and trucks</div></div>
+          <div class="metric"><div class="v">&gt;50%</div><div class="d">Of truck volume enters via 4 borders: Kundli, Rajokri, Badarpur &amp; Tikri</div><div class="s">Nearly 90% across the top 20 plazas · IIT Delhi, TERI &amp; A-PAG, 2026</div></div>
+          <div class="metric"><div class="v">~20%</div><div class="d">Of daily truck entries missing from digital RFID logs</div><div class="s">Monthly-pass vehicles · IIT Delhi, TERI &amp; A-PAG, 2026</div></div>
+        </div>
+      </div>
+
+      <div class="pulse-grid" role="tabpanel" id="panel-air" aria-labelledby="tab-air" hidden>
+        <div class="chartbox">
+          <div class="ct">Air freight at DEL, October 2026 · metric tonnes</div>
+          <canvas id="airChart" role="img" aria-label="Bar chart: 116,476 metric tonnes total air freight at Delhi in October 2026, of which 80,357 international and 36,119 domestic."></canvas>
+        </div>
+        <div class="metrics">
+          <div class="metric"><div class="v hl">116,476 MT</div><div class="d">Total air freight at DEL, October 2026 · ~3,757 MT/day</div><div class="s">+22.6% YoY vs Oct 2025 · <a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex4.pdf" target="_blank" rel="noopener">AAI</a> Annexure IV-C</div></div>
+          <div class="metric"><div class="v">80,357 MT</div><div class="d">International air freight, October 2026</div><div class="s">~2,592 MT/day · +36.0% YoY · <a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex4.pdf" target="_blank" rel="noopener">AAI</a> Annexure IV-A</div></div>
+          <div class="metric"><div class="v">36,119 MT</div><div class="d">Domestic air freight, October 2026</div><div class="s">~1,165 MT/day · +0.6% YoY · <a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex4.pdf" target="_blank" rel="noopener">AAI</a> Annexure IV-B</div></div>
+          <div class="metric"><div class="v">750,458 MT</div><div class="d">FY 2026–27 year-to-date total air freight (Apr–Oct 2026)</div><div class="s">+13.7% YoY · <a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex4.pdf" target="_blank" rel="noopener">AAI</a> Annexure IV-C · Also: 100,000+ cargo pieces/day avg at Terminal 1 (Delhi Airport Cargo)</div></div>
+        </div>
+      </div>
+
+      <div class="sources">Sources: IIT Delhi / TERI / A-PAG, interstate truck study, June 2026 · MCD border toll estimates · <a href="https://www.aai.aero/sites/default/files/traffic-news/Oct2k26Annex4.pdf" target="_blank" rel="noopener">AAI Traffic News, October 2026, Annexure IV (DEL / DIAL)</a> · Delhi Airport Cargo. Daily air-cargo averages are the October 2026 monthly totals divided by 31 days.</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Why Meego</div><h2>One place for many providers.</h2></div>
+      <p>Work with many providers through a single interface. You choose, Meego doesn't lock you in.</p>
+    </div>
+    <div class="cards c3">
+      <div class="card"><div class="k">Choice</div><h3>Provider choice in one place</h3><p>Benchmark many logistics providers through one interface and pick the one that fits.</p></div>
+      <div class="card"><div class="k">Data</div><h3>Decisions backed by data</h3><p>Algorithms estimate missing pricing, transit times and reliability, and label what is estimated.</p></div>
+      <div class="card"><div class="k">Tracking</div><h3>Tracking in the same place</h3><p>Follow the shipment from the same place you booked it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="businesses">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">For businesses</div><h2>Built for Indian businesses.</h2></div>
+      <p>For businesses that ship freight, starting in Delhi NCR.</p>
+    </div>
+    <div class="cards c4 aud">
+      <div class="card"><div class="k">SMEs</div><h3>SMEs</h3><p>Benchmark providers without calling around for rates.</p></div>
+      <div class="card"><div class="k">Manufacturers</div><h3>Manufacturers</h3><p>See transit times and reliability before you book.</p></div>
+      <div class="card"><div class="k">D2C &amp; e-commerce</div><h3>D2C and e-commerce brands</h3><p>Book and track shipments from one screen.</p></div>
+      <div class="card"><div class="k">Traders</div><h3>Traders</h3><p>Know which numbers are measured and which are estimates.</p></div>
+    </div>
+
+    <div class="subhead">Freight types across Delhi NCR</div>
+    <div class="cards c4">
+      <div class="ftype"><span class="ab">FTL</span><h3>Full Truckload (FTL)</h3><p>Dedicated trucks for bulk industrial and wholesale runs.</p></div>
+      <div class="ftype"><span class="ab">PTL</span><h3>Part Load (PTL)</h3><p>Shared capacity when you don't need a full vehicle.</p></div>
+      <div class="ftype"><span class="ab">Express</span><h3>Express Parcel</h3><p>Time-sensitive B2B dispatches across NCR corridors.</p></div>
+      <div class="ftype"><span class="ab">Cold-chain</span><h3>Cold-Chain &amp; Airport Feeder</h3><p>Temperature-controlled and bonded road-feeder runs connecting to DEL.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="quote">
+  <div class="wrap">
+    <div class="quote">
+      <div>
+        <div class="eyebrow">Get a quote</div>
+        <h2>Tell us what you're shipping.</h2>
+        <p class="lead" style="margin-top:18px">Share your pickup, drop and goods. <b style="font-weight:600;color:var(--ink)">Get a quote</b> opens your email app with the details filled in, and Meego's team will come back with provider options.</p>
+        <ul class="qpoints">
+          <li>No account or sign-up needed.</li>
+          <li>Nothing is sent until you press send in your own email app.</li>
+          <li>Your details are used only to respond to your request.</li>
+        </ul>
+        <p class="caption" style="margin-top:22px">Questions? <a href="mailto:support@musen.in" style="color:var(--o3)">support@musen.in</a></p>
+      </div>
+      <form class="q" id="quoteForm" aria-label="Quote request" novalidate>
+        <label>Name<input name="name" autocomplete="name" placeholder="Your name" required></label>
+        <label>Work email<input name="email" type="email" autocomplete="email" placeholder="you@company.in" required></label>
+        <label class="full">Company<input name="company" autocomplete="organization" placeholder="Company name"></label>
+        <label>Pickup<input name="pickup" placeholder="e.g. Gurugram / Kundli" required></label>
+        <label>Drop<input name="drop" placeholder="e.g. Noida / IGI Cargo" required></label>
+        <label class="full">Freight type
+          <select name="freight" required>
+            <option value="" selected disabled>Select a freight type</option>
+            <option>Full Truckload (FTL)</option>
+            <option>Part Load / PTL</option>
+            <option>Express Parcel</option>
+            <option>Cold-Chain / Airport Feeder</option>
+          </select>
+        </label>
+        <label class="full">Approximate weight / shipment details<textarea name="details" placeholder="e.g. 2 tonnes of packaged goods, 12 pallets"></textarea></label>
+        <button class="btn primary full-btn" type="submit">Get a quote <span aria-hidden="true">→</span></button>
+        <div class="fallback" id="quoteFallback" role="status" aria-live="polite">
+          <span id="fallbackText">Your email app should now be open with your request. If it didn't open, copy the details or email us directly.</span>
+          <div class="fb-actions"><button type="button" id="copyDetails">Copy details</button><a href="mailto:support@musen.in" id="directMail">Email support@musen.in directly</a></div>
+        </div>
+        <p class="note">Get a quote opens your email app with a message to <a href="mailto:support@musen.in">support@musen.in</a>. Nothing is sent from this page. Contact details are used only to respond to your request. See <a href="#legal" class="legal-link">Privacy &amp; Terms</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div style="margin-bottom:14px"><span class="wm">meego<span class="dot" aria-hidden="true"></span></span></div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:14px;color:var(--ink2);font-size:14px"><img src="data:image/png;base64,__MUSENMARK__" alt="Musen" style="height:18px"> a Musen company</div>
+        <p class="small">Operated by Musen Solutions, Dubai.<br><a href="mailto:support@musen.in">support@musen.in</a></p>
+      </div>
+      <div><h4>Meego</h4><ul><li><a href="#how">How it works</a></li><li><a href="#compare">Benchmarking</a></li><li><a href="#pulse">Freight pulse</a></li><li><a href="#businesses">For businesses</a></li><li><a href="#quote">Get a quote</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="#legal" id="legal-open">Privacy &amp; Terms</a></li><li><a href="https://musen.in">Musen · musen.in</a></li><li><a href="mailto:support@musen.in">Contact</a></li></ul></div>
+    </div>
+    <div class="copy"><span>© 2026 Musen Solutions, Dubai.</span><span><span class="sep" aria-hidden="true">·</span>meego.in · Road freight across Delhi NCR</span></div>
+  </div>
+</footer>
+
+<dialog class="legal" id="legal" aria-labelledby="legal-title">
+  <div class="legal-inner">
+    <div class="legal-head">
+      <div>
+        <div class="eyebrow" style="margin-bottom:12px">Legal</div>
+        <h2 id="legal-title">Privacy &amp; Terms</h2>
+      </div>
+      <button class="legal-close" type="button" aria-label="Close">&times;</button>
+    </div>
+    <p class="legal-meta">Meego · Operated by Musen Solutions, Dubai · Last updated 24 December 2026</p>
+
+    <h3>Privacy</h3>
+    <p>This website, meego.in, is operated by Musen Solutions, Dubai.</p>
+    <ul>
+      <li><b>Quote requests.</b> The quote form on this page does not send anything to our servers. It opens your own email app with the details you entered, such as your name, work email, company, pickup, drop, freight type and shipment details. If you send that email to <a href="mailto:support@musen.in">support@musen.in</a>, we use those details only to respond to your request.</li>
+      <li><b>No tracking cookies.</b> This site does not use tracking or advertising cookies, and it does not run analytics that identify you.</li>
+      <li><b>No selling of data.</b> We do not sell, rent or trade personal information.</li>
+      <li><b>Retention.</b> We keep enquiry emails only as long as needed to handle them and to meet legal obligations.</li>
+      <li><b>Your choices.</b> You can ask us to access, correct or delete the information you sent us by writing to <a href="mailto:support@musen.in">support@musen.in</a>.</li>
+    </ul>
+
+    <h3>Terms of use</h3>
+    <ul>
+      <li>By using this website you agree to these terms. If you do not agree, please do not use the site.</li>
+      <li>The content, names, logos and design on this site belong to Musen Solutions, Dubai, unless stated otherwise. You may not copy or reuse them without our written permission.</li>
+      <li>Benchmarks on this site are informational and are cited from public studies and official statistics, including IIT Delhi / TERI / A-PAG (June 2026), MCD border toll estimates, Airports Authority of India traffic data (October 2026) and Delhi Airport Cargo. They describe Delhi NCR freight activity, not Meego's own volumes, and may change as sources are updated.</li>
+      <li>Provider comparisons, maps and status indicators shown as illustrations are examples of the interface, not offers, quotes or pricing.</li>
+      <li>Freight bookings are subject to the terms agreed between you, Meego and the relevant logistics provider at the time of booking.</li>
+      <li>To the extent permitted by law, Musen Solutions is not liable for any loss arising from use of this website.</li>
+      <li>Questions about these terms: <a href="mailto:support@musen.in">support@musen.in</a>.</li>
+    </ul>
+  </div>
+</dialog>
